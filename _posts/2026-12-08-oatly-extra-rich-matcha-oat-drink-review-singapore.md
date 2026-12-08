@@ -383,6 +383,19 @@ date: 2026-12-08
     .cs-swatches { grid-template-columns: 1fr; }
     .cs-swatch-mid b { transform: rotate(90deg); }
   }
+
+  /* Related reviews */
+  .cs-related { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .cs .cs-related li { margin: 0; }
+  .cs .cs-related a { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; padding: 12px 14px; background: #fff; border: 1.5px solid var(--ink); border-radius: 16px; color: var(--ink); text-decoration: none; }
+  .cs .cs-related a:hover { background: var(--pudding); }
+  .cs .cs-related a:focus-visible { outline: 3px solid var(--denim); outline-offset: 3px; }
+  .cs-rel-date { display: grid; place-items: center; text-align: center; width: 64px; height: 58px; border: 1.5px solid var(--ink); border-radius: 12px; background: var(--banana); line-height: 1; }
+  .cs-rel-date strong { display: block; font-family: var(--display); font-weight: 800; font-size: 20px; }
+  .cs-rel-date span { display: block; font-size: 11px; font-weight: 700; margin-top: 2px; }
+  .cs-rel-title { display: block; font-weight: 700; font-size: 16px; line-height: 1.3; }
+  .cs-rel-blurb { display: block; font-size: 14px; color: #5c5640; margin-top: 2px; }
+  @media (max-width: 520px) { .cs .cs-related a { grid-template-columns: 52px 1fr; gap: 12px; } .cs-rel-date { width: 52px; height: 52px; } .cs-rel-date strong { font-size: 17px; } }
 </style>
 
 <script type="application/ld+json">
@@ -526,7 +539,7 @@ date: 2026-12-08
       <div class="cs-special-head"><h4>Flavour over appearance</h4><span class="cs-tag">Taste test</span></div>
       <p>It looks murky in the glass, but it tastes noticeably like <strong>real matcha</strong> rather than sweet green tea essence, with a clean, light oat-milk finish that never feels cloying.</p>
     </div>
-    <p class="cs-note">💡 <strong>Neon green carton?</strong> If a ready-to-drink matcha still pours bright green after UHT, it often has added colouring.</p>
+    <p class="cs-note">💡 <strong>Neon green carton?</strong> If a ready-to-drink matcha still pours bright green after UHT, it often has added colouring. For another supermarket matcha milk showdown, see <a href="/2026/10/21/magnolia-vs-marigold-matcha-milk.html">Magnolia vs Marigold HL</a>.</p>
   </section>
 
   <!-- Glow-up -->
@@ -540,10 +553,22 @@ date: 2026-12-08
       </li>
       <li>
         <h4>Float a fresh matcha shot</h4>
-        <p>Whisk a shot of <strong>EIEN Moment</strong> and float it right on top for a vivid two-tone green gradient.</p>
+        <p>Whisk a shot of <strong><a href="/2026/11/03/eien-matcha-singapore-moment-eve-still-comparison.html">EIEN Moment</a></strong> and float it right on top for a vivid two-tone green gradient. Curious how Moment tastes on its own? See my <a href="/2026/11/09/eien-matcha-singapore-review-part-2-usucha-latte-test.html">EIEN usucha & latte test</a>.</p>
       </li>
     </ol>
     <p class="cs-note">⚠️ <strong>Bitterness heads-up:</strong> the carton already packs at least 9g of matcha per litre, so an extra shot on top makes the finish noticeably <strong>bold and bitter</strong>. Great if you love strong matcha. If you prefer a milder cup, go lighter on the shot.</p>
+  </section>
+
+
+  <!-- Related reviews -->
+  <section class="cs-board cs-board-matcha" id="related">
+    <h2>🥛 More matcha milk & EIEN reviews</h2>
+    <p class="cs-lede">Related reviews, newest first.</p>
+    <ul class="cs-related">
+      <li><a href="/2026/11/09/eien-matcha-singapore-review-part-2-usucha-latte-test.html"><span class="cs-rel-date"><span><strong>09</strong><span>Nov 26</span></span></span><span><span class="cs-rel-title">EIEN Matcha Review Part 2: Usucha & Latte Test</span><span class="cs-rel-blurb">Moment, Eve & Still tasted as usucha and as lattes.</span></span></a></li>
+      <li><a href="/2026/11/03/eien-matcha-singapore-moment-eve-still-comparison.html"><span class="cs-rel-date"><span><strong>03</strong><span>Nov 26</span></span></span><span><span class="cs-rel-title">EIEN Matcha Review: Moment vs Eve vs Still</span><span class="cs-rel-blurb">The three tins compared by cultivar and dry powder colour.</span></span></a></li>
+      <li><a href="/2026/10/21/magnolia-vs-marigold-matcha-milk.html"><span class="cs-rel-date"><span><strong>21</strong><span>Oct 26</span></span></span><span><span class="cs-rel-title">Magnolia vs Marigold HL Matcha Milk</span><span class="cs-rel-blurb">Two supermarket matcha milks, compared label by label.</span></span></a></li>
+    </ul>
   </section>
 
 </div>
