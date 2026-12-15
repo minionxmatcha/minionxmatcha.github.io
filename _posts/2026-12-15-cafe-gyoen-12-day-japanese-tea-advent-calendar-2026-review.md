@@ -377,7 +377,7 @@ date: 2026-12-15
   .cs-box .cs-box-emoji { display: block; font-size: 28px; line-height: 1; margin-bottom: 6px; }
   .cs-box strong { display: block; font-family: var(--display); font-weight: 800; font-size: 16px; line-height: 1.2; margin-bottom: 4px; }
   .cs-box span { font-size: 13px; display: block; }
-  .cs .cs-box li.cs-box-secret { grid-column: 1 / -1; background: var(--banana); border-width: 2px; }
+  .cs .cs-box li.cs-box-secret { background: var(--banana); border-width: 2px; }
   .cs-board-xmas .cs-special { color: var(--ink); }
   .cs-board-xmas .cs-tag { background: var(--pudding); color: #6b5a12; }
   .cs-special.cs-special-dark { background: var(--ink); color: #fff; }
@@ -395,7 +395,7 @@ date: 2026-12-15
     {
       "@type": "Product",
       "name": "Cafe Gyoen 12-Day Japanese Tea Advent Calendar (2026 Limited Edition)",
-      "description": "Limited to 30 sets in Singapore ($105 SGD). Curated by Cafe Gyoen Matcha Bar (87 Club Street) for 21 Dec 2026 to 1 Jan 2027, featuring 4 single-origin matchas from Kagoshima, Uji, and Mie (5g each), light and dark roast hojicha powders (5g each), loose-leaf sencha and hojicha including Oscar Brekell's Senchaism, a bamboo chasen, a snack, a guided tasting diary, and an exclusive Day 12 mystery matcha.",
+      "description": "Limited to 30 sets in Singapore ($105 SGD). Curated by Cafe Gyoen Matcha Bar (87 Club Street) for 21 Dec 2026 to 1 Jan 2027, featuring 4 single-origin matchas from Kagoshima, Uji, and Mie (5g each), light and dark roast hojicha powders (5g each), loose-leaf sencha and hojicha including Oscar Brekell's Senchaism, a bamboo chasen, a guided tasting diary, and an exclusive Day 12 mystery matcha.",
       "image": "https://img.youtube.com/vi/73dhvqpBhls/hqdefault.jpg",
       "brand": {
         "@type": "Brand",
@@ -515,7 +515,6 @@ date: 2026-12-15
       <li><span class="cs-box-emoji" aria-hidden="true">🍃</span><strong>Loose-leaf teas</strong><span>Sencha & hojicha, incl. Senchaism</span></li>
       <li><span class="cs-box-emoji" aria-hidden="true">📖</span><strong>Tasting diary</strong><span>Daily brewing notes & flavour cues</span></li>
       <li><span class="cs-box-emoji" aria-hidden="true">🎋</span><strong>Bamboo chasen</strong><span>Full-size whisk, ready to use</span></li>
-      <li><span class="cs-box-emoji" aria-hidden="true">🍪</span><strong>A snack</strong><span>To pair with your tea</span></li>
       <li class="cs-box-secret"><span class="cs-box-emoji" aria-hidden="true">❓</span><strong>Day 12 mystery matcha</strong><span>A calendar-only release with a rich umami finale</span></li>
     </ul>
   </section>
