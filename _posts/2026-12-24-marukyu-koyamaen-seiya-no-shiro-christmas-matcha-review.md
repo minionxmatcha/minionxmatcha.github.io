@@ -565,11 +565,14 @@ date: 2026-12-24
 
   <!-- Related -->
   <section class="cs-board cs-board-matcha" id="related">
-    <h2>🍵 More Uji & festive matcha reviews</h2>
+    <h2>🍵 More Uji, festive & Marukyu Koyamaen posts</h2>
     <ul class="cs-related">
-      <li><a href="/2026/11/26/top-quali-tea-kyoto-christmas-trio-matcha-hojicha-review.html"><span class="cs-rel-date"><span><strong>26</strong><span>Nov 26</span></span></span><span><span class="cs-rel-title">Top Quali Tea Kyoto Christmas Trio</span><span class="cs-rel-blurb">Salted caramel double matcha, double hojicha and strawberry cloud.</span></span></a></li>
+      {% assign tq = site.posts | where: "title", "Top Quali Tea Kyoto Singapore Christmas Trio: Salted Caramel Double Matcha, Hojicha & Strawberry Cloud" | first %}
+      <li><a href="{% if tq %}{{ tq.url | relative_url }}{% else %}/2026/11/26/top-quali-tea-kyoto-christmas-trio-matcha-hojicha-review.html{% endif %}"><span class="cs-rel-date"><span><strong>26</strong><span>Nov 26</span></span></span><span><span class="cs-rel-title">Top Quali Tea Kyoto Christmas Trio</span><span class="cs-rel-blurb">Salted caramel double matcha, double hojicha and strawberry cloud.</span></span></a></li>
       <li><a href="/2026/11/24/furin-matcha-rei-review.html"><span class="cs-rel-date"><span><strong>24</strong><span>Nov 26</span></span></span><span><span class="cs-rel-title">Fūrin Matcha Rei (鈴) Review</span><span class="cs-rel-blurb">A light, bright matcha made for festive Christmas drinks.</span></span></a></li>
       <li><a href="/2026/08/31/naoki-uji-harmony-2-0-matcha-review.html"><span class="cs-rel-date"><span><strong>31</strong><span>Aug 26</span></span></span><span><span class="cs-rel-title">Naoki Uji Harmony 2.0 Review</span><span class="cs-rel-blurb">Five Uji cultivars in dairy milk, with a dark-chocolate finish.</span></span></a></li>
+      {% assign mh = site.posts | where: "title", "Mile High Series Part 2: Whisking Marukyu Koyamaen Isuzu Matcha in the Swiss Alps (Eiger, Mönch & Jungfrau)" | first %}
+      {% if mh %}<li><a href="{{ mh.url | relative_url }}"><span class="cs-rel-date"><span><strong>04</strong><span>Jan 26</span></span></span><span><span class="cs-rel-title">Mile High Series Part 2: Isuzu in the Swiss Alps</span><span class="cs-rel-blurb">Cold-whisking Marukyu Koyamaen Isuzu with Oatly, facing Eiger, Mönch & Jungfrau.</span></span></a></li>{% endif %}
     </ul>
   </section>
 
